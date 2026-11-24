@@ -1,5 +1,5 @@
 # Source: https://github.com/itdoginfo/allow-domains
-# Rules: 252
+# Rules: 253
 DOMAIN-SUFFIX,cloudfront.net
 IP-CIDR,23.228.249.0/24,no-resolve
 IP-CIDR,120.52.22.96/27,no-resolve
@@ -124,6 +124,7 @@ IP-CIDR,51.74.192.0/18,no-resolve
 IP-CIDR,64.252.64.0/18,no-resolve
 IP-CIDR,51.72.40.128/28,no-resolve
 IP-CIDR,51.72.40.144/28,no-resolve
+IP-CIDR,51.72.96.0/23,no-resolve
 IP-CIDR,13.113.196.64/26,no-resolve
 IP-CIDR,13.113.203.0/24,no-resolve
 IP-CIDR,52.199.127.192/26,no-resolve
