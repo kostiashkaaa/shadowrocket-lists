@@ -1,5 +1,5 @@
 # Source: https://github.com/itdoginfo/allow-domains
-# Rules: 141
+# Rules: 142
 DOMAIN-SUFFIX,instagram.com
 DOMAIN-SUFFIX,ig.me
 DOMAIN-SUFFIX,facebook.com
@@ -108,6 +108,7 @@ IP-CIDR6,2a03:2887:ff04::/46,no-resolve
 IP-CIDR6,2a03:2887:ff09::/48,no-resolve
 IP-CIDR6,2a03:2887:ff0a::/48,no-resolve
 IP-CIDR6,2a03:2887:ff1b::/48,no-resolve
+IP-CIDR6,2a03:2887:ff1d::/48,no-resolve
 IP-CIDR6,2a03:2887:ff1e::/48,no-resolve
 IP-CIDR6,2a03:2887:ff20::/48,no-resolve
 IP-CIDR6,2a03:2887:ff22::/47,no-resolve
